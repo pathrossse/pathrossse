@@ -67,8 +67,8 @@
 
 <div align="center">
 
-![Peter's GitHub stats](https://github-readme-stats.vercel.app/api?username=pathrossse&show_icons=true&theme=github_dark&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pathrossse&layout=compact&langs_count=8&theme=github_dark&hide_border=true)
+![Peter's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pathrossse&theme=github_dark)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pathrossse&theme=github_dark)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=pathrossse&theme=github-dark-blue&hide_border=true)
 
